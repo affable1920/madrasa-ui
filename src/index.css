@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  /* Breakpoints */
+  --breakpoint-xs: 375px;
+  --breakpoint-sm: 744px;
+  --breakpoint-md: 1280px;
+  --breakpoint-lg: 1920px;
+
+  --color-DEFAULT: #ffffff;
+  --color-light: #f5f5f5;
+  --color-border: #e5e5e5;
+  --color-text: #eaeaea;
+
+  --color-heading: #171717;
+  --color-sub-heading: #737373;
+
+  --color-yellow-100: #fefaec;
+  --color-yellow-950: #292108;
+  --color-yellow-900: #564616;
+
+  --bg-brand-100: #f9f6ff;
+
+  --color-primary-100: #f9f6ff;
+  --color-primary-400: #a781e5;
+  --color-primary-600: #6d2dd3;
+
+  /* Fonts */
+  --font-primary: "Bricolage Grotesque", sans-serif;
+  --font-secondary: "Manrope", sans-serif;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 20px;
+  --text-lg: 24px;
+  --text-xl: 30px;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    line-height: 1.2;
+  }
+
+  html {
+    @apply h-full w-full max-w-full;
+  }
+
+  body {
+    @apply h-full;
+  }
+
+  #root {
+    @apply h-full;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-bold;
+  }
+
+  h1 {
+    @apply text-lg;
+  }
+}
+
+.pointer {
+  @apply cursor-pointer;
+}
+
+@layer utilities {
+  .heading-primary {
+    @apply text-yellow-950 font-extrabold tracking-wide font-primary;
+  }
+}
